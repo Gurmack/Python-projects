@@ -1,14 +1,14 @@
-# =======================================================
+# =================================================
 # Classroom Points Calculator
-# =======================================================
+# =================================================
  
 # --- Assignment Operator (=) ---
 # Store the points earned by 5 classroom teams
 team1 = 100
 team2 = 200
-team3 = 80
-team4 = 160
-team5 = 230
+team3 = 150
+team4 = 220
+team5 = 80
  
 # --- Arithmetic Operators (+, -, *, /) ---
 # Calculate total and average points
@@ -17,7 +17,7 @@ average = total / 5
  
 print("Total points       :", total)
 print("Average per team   :", average)
-
+ 
 # Each point gives 2 reward stars
 stars_per_point = 2
 reward_stars = total * stars_per_point
@@ -33,7 +33,7 @@ print("Leftover stars     :", leftover)
  
 # --- Comparison Operators (>, <, ==, >=) ---
 # Compare this week's points with last week's points
-last_week = 300
+last_week = 500
  
 print("Better than last week? :", total > last_week)
 print("Same as last week?     :", total == last_week)
