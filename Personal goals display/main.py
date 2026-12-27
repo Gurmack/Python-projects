@@ -1,0 +1,18 @@
+import keyword
+username= input ("Enter your name: ")
+goal= input ("Enter one skill you want to be better at or be able to do: ")
+month= input ("Enter the month you want to reach it by: ")
+dailyminutes= 30
+print ("\nMY PERSONAL GOAL PLAN\n")
+print ("Name:", username)
+print ("Goal:", goal)
+print ("Target month:", month)
+print ("Daily practice:", dailyminutes, "minutes")
+print ("\nStatus:", end=" ")
+print ("Not started")
+print ("Reminder:", end=" - ")
+print ("Practise every day!")
+print ("\nIn one sentence:")
+print (username, "plans to work on", goal, "for", dailyminutes, "minutes every day until", month)
+print ("\nPython have reserved for itself:\n")
+print (keyword.kwlist)
