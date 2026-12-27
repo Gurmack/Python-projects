@@ -1,0 +1,8 @@
+print ("===== MY DAILY ROUTINE PRINTER =====")
+print ("7:00 am - I wake up and get ready for school")
+print ("8:00 am - I go to school")
+print ("4:00 pm - I finish school and start homework")
+print ("5:30 pm - I finsh homework and play some video games")
+print ("6:30 pm - I start eating dinner")
+print ("8:00 pm - I go to bed and sleep")
+print ("Hours I play video games a week:", 1 * 7)
